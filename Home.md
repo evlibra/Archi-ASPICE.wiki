@@ -1,0 +1,12 @@
+Welcome to the Archi_ASPICE wiki!
+
+As a sample model-based digital transformation
+- The textual [ASPICE standard](http://www.automotivespice.com/download/) is now available as a reusable model (see "ASPICE_Core_Model.archimate" in the repository).
+
+This is Standards/ProcessModel layer (see more details at my [article](https://www.linkedin.com/pulse/process-compliance-from-picture-worth-thousand-words-model-vasiuk/)
+
+Having your team process activities as the application layer, you can import this model as Standards/ProcessModel layer and map it to your activities (see more details at [Getting started with Archi](https://docs.google.com/document/d/1EP0HkrWXtO-gGuLwMVj8hukgIGabVbdVGCcnYESYjFI/edit?usp=sharing)
+
+Or you can open this model and start creating your team process activities in your own view, taking elements of the Standards/ProcessModel as a reference with further mapping.
+
+Details on how to work with Archi views and mapping/relationship can be found in the Archi documentation (or you can request the demo from me). 
