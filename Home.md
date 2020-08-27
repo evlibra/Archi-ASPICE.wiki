@@ -9,4 +9,4 @@ Having your team process activities as the application layer, you can import thi
 
 Or you can open this model and start creating your team process activities in your own view, taking elements of the Standards/ProcessModel as a reference with further mapping.
 
-Details on how to work with Archi views and mapping/relationship can be found in the Archi documentation (or you can request the demo from me). 
+Details on how to work with Archi views and mapping/relationship can be found in the [Archi user guide](https://www.archimatetool.com/downloads/Archi%20User%20Guide.pdf) (or you can request the demo from [me](https://www.linkedin.com/in/evgeniivasiuk/)). 
