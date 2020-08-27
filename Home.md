@@ -3,7 +3,7 @@ Welcome to the Archi_ASPICE wiki!
 **As a sample model-based digital transformation**
 - **The textual [ASPICE standard](http://www.automotivespice.com/download/) is now available as a reusable model sample - see "[ASPICE_Core_Model.archimate](https://github.com/evlibra/Archi_ASPICE)" in the repository.**
 
-This is Standards/ProcessModel layer of the idea described at my [article](https://www.linkedin.com/pulse/process-compliance-from-picture-worth-thousand-words-model-vasiuk/)). 
+This is Standards/ProcessModel layer of the idea described at my [article](https://www.linkedin.com/pulse/process-compliance-from-picture-worth-thousand-words-model-vasiuk/). 
 
 The current version contains Generic Practices and Base Practices. As part of the model, most Base Practices are linked to related Work Products based on Outcomes. It can be merged with any other model and kept updated over time. Similar can be done for other standards or practices (e.g. ISO-26262, Agile, etc.)
 
