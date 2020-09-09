@@ -11,4 +11,6 @@ Having your team process activities at the Application Layer (Application Proces
 The mapping can be done using "Realization" relations, which is convenient to perform by drag-n-drop of Standard's elements over Team's (or vice versa) on the view.
 
 
-Details on how to work with Archi views and mapping/relationship can be found in the [Archi user guide](https://www.archimatetool.com/downloads/Archi%20User%20Guide.pdf) (or you can request the demo from [me](https://www.linkedin.com/in/evgeniivasiuk/)). 
+Details on how to work with Archi views and mapping/relationship can be found in the [Archi user guide](https://www.archimatetool.com/downloads/Archi%20User%20Guide.pdf) (or you can request the demo from [me](https://www.linkedin.com/in/evgeniivasiuk/)).
+
+Interested in this and other ASPICE-related topics are welcome to join the process improvement community [ABCE - ASPICE Beyond Central Europe](https://www.linkedin.com/groups/12250136/)
