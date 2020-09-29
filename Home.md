@@ -1,7 +1,7 @@
 Welcome to the Archi_ASPICE wiki!
 
 **As a sample model-based digital transformation (from static to dynamic)**
-- **The textual [ASPICE standard](http://www.automotivespice.com/download/) is now available as a reusable model sample - see "[ASPICE_Core_Model.archimate](https://github.com/evlibra/Archi_ASPICE)" in the repository, or [Web-based Preview](https://evlibra.github.io/Archi_ASPICE/)**
+- **The textual [ASPICE standard](http://www.automotivespice.com/download/) is now available as a reusable model sample - see "[ASPICE_Core_Model.archimate](https://github.com/evlibra/Archi_ASPICE)" in the repository, or [Interactive web-based Preview](https://evlibra.github.io/Archi_ASPICE/) Note: Current web-preview is generated from Archi's default HTML report which does not have Visualiser showing all relationship of the model (there are other tools which can show it on the web too)**
 
 This is Standards/ProcessModel layer of the idea described at my [article](https://www.linkedin.com/pulse/process-compliance-from-picture-worth-thousand-words-model-vasiuk/). 
 
