@@ -9,7 +9,7 @@ See [web-preview](https://evlibra.github.io/Archi-ASPICE/)
 The idea is described at my [article](https://www.linkedin.com/pulse/process-compliance-from-picture-worth-thousand-words-model-vasiuk/), and sample contains Standards/ProcessModel layer.
 
 Current version contains:
-* Generic Practices and Base Practices.
+* Generic Practices, Base Practices and Work Products
 * Base Practices linked to related Work Products based on Outcomes.
 
 It can be merged with any other model and kept updated over time.
