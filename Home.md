@@ -1,6 +1,10 @@
-Welcome to the Archi_ASPICE wiki!
+Welcome to the Archi-ASPICE wiki!
 
-[web-preview](https://evlibra.github.io/Archi-ASPICE/) of model-based digital transformation for the [textual](http://www.automotivespice.com/download/) ASPICE standard to a reusable [model](https://github.com/evlibra/Archi-ASPICE) - 
+Model-based digital transformation for the [textual](http://www.automotivespice.com/download/) ASPICE standard to a reusable [model](https://github.com/evlibra/Archi-ASPICE)
+
+See [web-preview](https://evlibra.github.io/Archi-ASPICE/), Views -> ASPICE-Basic-Views -> ASPICE - Basic
+
+***
 
 The idea is described at my [article](https://www.linkedin.com/pulse/process-compliance-from-picture-worth-thousand-words-model-vasiuk/), and sample contains Standards/ProcessModel layer.
 
