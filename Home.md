@@ -2,7 +2,7 @@ Welcome to the Archi-ASPICE wiki!
 
 Repository of Model-based digital transformation for the [textual](http://www.automotivespice.com/download/) ASPICE standard to a reusable [model](https://github.com/evlibra/Archi-ASPICE)
 
-See [web-preview](https://evlibra.github.io/Archi-ASPICE/), Views -> ASPICE-Basic-Views -> ASPICE - Basic
+See [web-preview](https://evlibra.github.io/Archi-ASPICE/)
 
 ***
 
